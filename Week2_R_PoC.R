@@ -1,9 +1,11 @@
 install.packages("readxl")
+install.packages("tinytex")
 library(ggplot2)
 library(data.table)
 library(dplyr)
 library(readxl)
 library(plotly)
+library(tinytex)
 getwd()
 
 #1.	Create data frame "dfCountries", load countries population file in it.
